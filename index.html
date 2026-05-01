@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Salon — AI-Assisted Booking</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════ NAVBAR ═══════ -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <div class="nav-logo-dot"></div>Smart Salon
+    </a>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#barbers">Select Barbers</a></li>
+      <li><a href="#confirmation">My Bookings</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="profile-wrap">
+        <div class="profile-trigger">
+          <div class="profile-avatar">AK</div>
+          Arjun Kumar
+          <i class="fa fa-chevron-down" style="font-size:.6rem;opacity:.7"></i>
+        </div>
+        <div class="profile-dropdown">
+          <div class="pd-header">
+            <div class="pd-name">Arjun Kumar</div>
+            <div class="pd-email">arjun@example.com</div>
+          </div>
+          <div class="pd-item"><i class="fa fa-user"></i>My Profile</div>
+          <div class="pd-item"><i class="fa fa-calendar-check"></i>My Bookings</div>
+          <div class="pd-item"><i class="fa fa-gear"></i>Settings</div>
+          <div class="pd-item danger"><i class="fa fa-arrow-right-from-bracket"></i>Log Out</div>
+        </div>
+      </div>
+      <button class="nav-cta" onclick="openModal()">Book Now</button>
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════ HERO ═══════ -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-tag">
+        <div class="hero-tag-pulse"></div>Smart · Fast · Effortless
+      </div>
+      <h1 class="hero-title">
+        <span>Style Smarter.</span>
+        <span>Book Faster.</span>
+      </h1>
+      <p class="hero-sub">Book your salon appointment effortlessly with smart assistance and a seamless, premium
+        experience.</p>
+      <div class="hero-btns">
+        <button class="btn-hero-primary" onclick="openModal()"><i class="fa fa-calendar-plus"></i> Book
+          Appointment</button>
+        <a class="btn-hero-outline" href="#services"><i class="fa fa-scissors"></i> Explore Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ PROCESS STEPS (moved here, right after hero) ═══════ -->
+  <section id="process-steps">
+    <div class="container">
+      <div class="steps-header fu">
+        <div class="sec-label">How It Works</div>
+        <h2 class="sec-title">Book in Four Simple Steps</h2>
+      </div>
+      <div class="steps-grid fu" style="transition-delay:.1s">
+
+        <!-- Step 1 -->
+        <div class="step-card">
+          <div class="step-top-label">Step - 1</div>
+          <div class="step-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 8C8 6.9 8.9 6 10 6H30C31.1 6 32 6.9 32 8V28L26 34H10C8.9 34 8 33.1 8 32V8Z" stroke="#213555"
+                stroke-width="2" stroke-linejoin="round" />
+              <path d="M26 28H32L26 34V28Z" stroke="#213555" stroke-width="2" stroke-linejoin="round" />
+              <path d="M14 14H26M14 19H26M14 24H20" stroke="#213555" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="step-title">Choose Service</div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card">
+          <div class="step-top-label">Step - 2</div>
+          <div class="step-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="14" r="6" stroke="#213555" stroke-width="2" />
+              <path d="M8 34C8 27.373 13.373 22 20 22C26.627 22 32 27.373 32 34" stroke="#213555" stroke-width="2"
+                stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="step-title">Select Barber</div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card">
+          <div class="step-top-label">Step - 3</div>
+          <div class="step-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="13" stroke="#213555" stroke-width="2" />
+              <path d="M20 12V20L25 25" stroke="#213555" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="step-title">Pick Time</div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="step-card">
+          <div class="step-top-label">Step - 4</div>
+          <div class="step-icon-wrap">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 20L16 28L32 12" stroke="#213555" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <circle cx="20" cy="20" r="13" stroke="#213555" stroke-width="2" />
+            </svg>
+          </div>
+          <div class="step-title">Confirm</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ SERVICES ═══════ -->
+  <section id="services">
+    <div class="container">
+      <div class="services-wrap fu">
+        <div>
+          <div class="sec-label">What We Offer</div>
+          <h2 class="sec-title">Our Premium Services</h2>
+        </div>
+      </div>
+
+      <!-- Selected Services Summary Bar -->
+      <div id="svc-summary" class="svc-summary" style="display:none">
+        <div class="svc-summary-inner">
+          <div class="svc-summary-left">
+            <span class="svc-summary-label">Selected:</span>
+            <div id="svc-chips" class="svc-chips"></div>
+          </div>
+          <button class="svc-proceed-btn" onclick="proceedToBarbers()">
+            Continue to Select Barber <i class="fa fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="services-grid fu" style="transition-delay:.1s">
+
+        <!-- Haircut -->
+        <div class="svc-card" id="svc-haircut" onclick="toggleService(this,'Haircut','₹299')">
+          <div class="svc-icon-area">
+            <img src="service_images/hair_cutting.jpg" loading="lazy" alt="Service Image">
+          </div>
+          <div class="svc-body">
+            <div class="svc-name">Haircut</div>
+            <div class="svc-desc">Classic to contemporary cuts tailored to your face shape and personal style.</div>
+            <div class="svc-price"><sup>₹</sup>299 <span>onwards</span></div>
+            <button class="svc-btn">Add Service</button>
+          </div>
+        </div>
+
+        <!-- Beard Grooming -->
+        <div class="svc-card" id="svc-beard" onclick="toggleService(this,'Beard Grooming','₹249')">
+          <div class="svc-icon-area">
+            <img src="service_images/beard_groom.jpg" loading="lazy" alt="Service Image">
+          </div>
+          <div class="svc-body">
+            <div class="svc-name">Beard Grooming</div>
+            <div class="svc-desc">Precise shaping, trimming, and conditioning for a perfectly groomed beard.</div>
+            <div class="svc-price"><sup>₹</sup>249 <span>onwards</span></div>
+            <button class="svc-btn">Add Service</button>
+          </div>
+        </div>
+
+        <!-- Styling -->
+        <div class="svc-card" id="svc-styling" onclick="toggleService(this,'Styling','₹349')">
+          <div class="svc-icon-area">
+            <img src="service_images/hair_styling.jpg" loading="lazy" alt="Service Image">
+          </div>
+          <div class="svc-body">
+            <div class="svc-name">Styling</div>
+            <div class="svc-desc">Professional finishing with premium products for casual to formal looks.</div>
+            <div class="svc-price"><sup>₹</sup>349 <span>onwards</span></div>
+            <button class="svc-btn">Add Service</button>
+          </div>
+        </div>
+
+        <!-- Shaving -->
+        <div class="svc-card" id="svc-shaving" onclick="toggleService(this,'Shaving','₹199')">
+          <div class="svc-icon-area">
+            <img src="service_images/shaving.jpg" loading="lazy" alt="Service Image">
+          </div>
+          <div class="svc-body">
+            <div class="svc-name">Shaving</div>
+            <div class="svc-desc">Smooth, precise shaving with hot towel treatment for a clean and fresh finish.</div>
+            <div class="svc-price"><sup>₹</sup>199 <span>onwards</span></div>
+            <button class="svc-btn">Add Service</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ BARBERS ═══════ -->
+  <section id="barbers">
+    <div class="container">
+      <div class="barbers-header fu">
+        <div class="sec-label" style="justify-content:center">Expert Team</div>
+        <h2 class="sec-title">Meet Your Barbers</h2>
+        <p class="sec-sub" style="margin:0 auto">Skilled professionals with years of experience. Select your preferred
+          barber.</p>
+      </div>
+      <div class="barbers-grid fu" style="transition-delay:.1s">
+
+        <div class="barber-card" onclick="selectBarber(this,'Atul Sharma')">
+          <div class="barber-photo">
+            <img src="barber_images/Jitu-Photo-low.jpg" loading="lazy" alt="Atul" />
+            <div class="avail-pill">
+              <div class="avail-dot on"></div>Available
+            </div>
+          </div>
+          <div class="barber-body">
+            <div class="barber-name">Atul Sharma</div>
+            <div class="barber-spec">Haircut · Styling · Beard</div>
+            <div class="barber-rating">
+              <div class="stars"><i class="fa fa-star star"></i><i class="fa fa-star star"></i><i
+                  class="fa fa-star star"></i><i class="fa fa-star star"></i><i class="fa fa-star star"></i></div>
+              <span class="r-val">4.9</span><span class="r-cnt">(218)</span>
+            </div>
+            <button class="barber-btn">Select Barber</button>
+          </div>
+        </div>
+
+        <div class="barber-card" onclick="selectBarber(this,'Rahul Verma')">
+          <div class="barber-photo">
+            <img src="barber_images/shutterstock_1324485902.jpg" loading="lazy" alt="Rahul" />
+            <div class="avail-pill">
+              <div class="avail-dot on"></div>Available
+            </div>
+          </div>
+          <div class="barber-body">
+            <div class="barber-name">Rahul Verma</div>
+            <div class="barber-spec">Shaving · Beard Grooming</div>
+            <div class="barber-rating">
+              <div class="stars"><i class="fa fa-star star"></i><i class="fa fa-star star"></i><i
+                  class="fa fa-star star"></i><i class="fa fa-star star"></i><i class="fa fa-star-half-alt star"></i>
+              </div>
+              <span class="r-val">4.7</span><span class="r-cnt">(183)</span>
+            </div>
+            <button class="barber-btn">Select Barber</button>
+          </div>
+        </div>
+
+        <div class="barber-card" onclick="selectBarber(this,'Karan Mehta')">
+          <div class="barber-photo">
+            <img src="barber_images/shutterstock_2411368769.jpg" loading="lazy" alt="Karan" />
+            <div class="avail-pill">
+              <div class="avail-dot busy"></div>Busy · 25 min
+            </div>
+          </div>
+          <div class="barber-body">
+            <div class="barber-name">Karan Mehta</div>
+            <div class="barber-spec">Haircut · Color</div>
+            <div class="barber-rating">
+              <div class="stars"><i class="fa fa-star star"></i><i class="fa fa-star star"></i><i
+                  class="fa fa-star star"></i><i class="fa fa-star star"></i><i class="fa fa-star star"></i></div>
+              <span class="r-val">4.8</span><span class="r-cnt">(152)</span>
+            </div>
+            <button class="barber-btn">Select Barber</button>
+          </div>
+        </div>
+
+        <div class="barber-card" onclick="selectBarber(this,'Dev Patel')">
+          <div class="barber-photo">
+            <img src="barber_images/shutterstock_2618678419.jpg" loading="lazy" alt="Dev" />
+            <div class="avail-pill">
+              <div class="avail-dot on"></div>Available
+            </div>
+          </div>
+          <div class="barber-body">
+            <div class="barber-name">Dev Patel</div>
+            <div class="barber-spec">Styling · Beard · Shaving</div>
+            <div class="barber-rating">
+              <div class="stars"><i class="fa fa-star star"></i><i class="fa fa-star star"></i><i
+                  class="fa fa-star star"></i><i class="fa fa-star star"></i><i class="fa fa-star-half-alt star"></i>
+              </div>
+              <span class="r-val">4.6</span><span class="r-cnt">(97)</span>
+            </div>
+            <button class="barber-btn">Select Barber</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CONFIRMATION ═══════ -->
+  <section id="confirmation">
+    <div class="conf-inner">
+      <div class="fu">
+        <div class="sec-label">Booking Summary</div>
+        <h2 class="sec-title">Review Your<br>Appointment</h2>
+        <p class="sec-sub">Confirm your details below. You can modify up to 2 hours before your appointment.</p>
+      </div>
+      <div class="conf-card fu" style="transition-delay:.15s">
+        <div id="conf-main">
+          <div class="conf-card-top">
+            <h3>Appointment Details</h3>
+            <p>Review before confirming</p>
+          </div>
+          <div class="conf-rows" id="conf-rows">
+            <div class="conf-row"><span class="ck">Service</span><span class="cv" id="cr-service">—</span></div>
+            <div class="conf-row"><span class="ck">Barber</span><span class="cv" id="cr-barber">—</span></div>
+            <div class="conf-row"><span class="ck">Date</span><span class="cv" id="cr-date">—</span></div>
+            <div class="conf-row"><span class="ck">Time</span><span class="cv" id="cr-time">—</span></div>
+            <div class="conf-row"><span class="ck">Total</span><span class="cv accent" id="cr-total">—</span></div>
+          </div>
+          <div class="conf-actions">
+            <button class="btn-confirm" onclick="doConfirm()">Confirm Appointment</button>
+            <button class="btn-modify" onclick="openModal()">Modify</button>
+          </div>
+        </div>
+        <div class="conf-success" id="conf-success">
+          <div class="success-circle"><i class="fa fa-check"></i></div>
+          <div class="success-title">Confirmed!</div>
+          <div class="success-sub">Your appointment has been booked. See you soon!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ FOOTER ═══════ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="ft-brand">
+        <div class="ft-logo">
+          <div class="ft-logo-dot"></div>Smart Salon
+        </div>
+        <p>Where modern technology meets master craftsmanship. Redefining the grooming experience one appointment at a
+          time.</p>
+        <div class="ft-socials">
+          <a class="ft-social" href="#"><i class="fab fa-instagram"></i></a>
+          <a class="ft-social" href="#"><i class="fab fa-facebook-f"></i></a>
+          <a class="ft-social" href="#"><i class="fab fa-twitter"></i></a>
+          <a class="ft-social" href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="ft-col">
+        <h4>Services</h4>
+        <ul class="ft-links">
+          <li><a href="#services">Haircut</a></li>
+          <li><a href="#services">Beard Grooming</a></li>
+          <li><a href="#services">Styling</a></li>
+          <li><a href="#services">Shaving</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Company</h4>
+        <ul class="ft-links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#barbers">Our Barbers</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Contact</h4>
+        <ul class="ft-links">
+          <li><a href="#"><i class="fa fa-location-dot" style="color:#5dade2;width:16px"></i> Ring Road, Surat</a></li>
+          <li><a href="tel:+916352001234"><i class="fa fa-phone" style="color:#5dade2;width:16px"></i> +91 63520
+              01234</a></li>
+          <li><a href="mailto:hello@smartsalon.in"><i class="fa fa-envelope" style="color:#5dade2;width:16px"></i>
+              hello@smartsalon.in</a></li>
+          <li><a href="#"><i class="fa fa-clock" style="color:#5dade2;width:16px"></i> 9 AM – 9 PM Daily</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Smart Salon. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════ FLOATING AI ASSISTANT BUTTON ═══════ -->
+  <button class="ai-fab" id="ai-fab" onclick="toggleChat()" aria-label="AI Assistant">
+    <i class="fa fa-comment-dots" id="fab-icon"></i>
+    <span class="fab-label" id="fab-label">AI Assistant</span>
+    <div class="fab-badge"></div>
+  </button>
+
+  <!-- ═══════ CHAT POPUP ═══════ -->
+  <div class="chat-popup" id="chat-popup">
+    <div class="chat-head">
+      <div class="chat-head-left">
+        <div class="chat-head-avatar"><i class="fa fa-robot"></i></div>
+        <div class="chat-head-info">
+          <div class="chat-name">AI Assistant</div>
+          <div class="chat-status">
+            <div class="chat-status-dot"></div>Online · Ready to help
+          </div>
+        </div>
+      </div>
+      <button class="chat-close" onclick="toggleChat()"><i class="fa fa-times"></i></button>
+    </div>
+    <div class="chat-body" id="chat-body">
+      <div class="msg bot">
+        <div class="bot-ico"><i class="fa fa-robot"></i></div>
+        <div class="bubble">Hi! 👋 I'm your Smart Salon AI Assistant. Try:<br><em>"Book 4pm haircut with Atul"</em>
+        </div>
+      </div>
+    </div>
+    <div class="chat-foot">
+      <input class="chat-input" id="chat-input" type="text" placeholder='e.g. "Book 4pm haircut with Atul"'
+        onkeydown="if(event.key==='Enter')sendMsg()" />
+      <button class="chat-send" onclick="sendMsg()"><i class="fa fa-paper-plane"></i></button>
+    </div>
+  </div>
+
+  <!-- ═══════ BOOKING MODAL ═══════ -->
+  <div class="modal-bg" id="modal-bg" onclick="outsideClose(event)">
+    <div class="modal">
+      <div class="modal-hd">
+        <div class="modal-title">Book Appointment</div>
+        <button class="modal-x" onclick="closeModal()"><i class="fa fa-times"></i></button>
+      </div>
+      <div class="modal-bd">
+        <div class="fg">
+          <label class="flabel">Service(s)</label>
+          <select class="fselect" id="m-service">
+            <option>Haircut — ₹299</option>
+            <option>Beard Grooming — ₹249</option>
+            <option>Styling — ₹349</option>
+            <option>Shaving — ₹199</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label class="flabel">Select Barber</label>
+          <select class="fselect" id="m-barber">
+            <option>Atul Sharma</option>
+            <option>Rahul Verma</option>
+            <option>Karan Mehta</option>
+            <option>Dev Patel</option>
+          </select>
+        </div>
+        <div class="frow">
+          <div class="fg" style="margin-bottom:0">
+            <label class="flabel">Date</label>
+            <input class="finput" type="date" id="m-date" />
+          </div>
+          <div class="fg" style="margin-bottom:0">
+            <label class="flabel">Time</label>
+            <select class="fselect" id="m-time">
+              <option>9:00 AM</option>
+              <option>10:00 AM</option>
+              <option>11:00 AM</option>
+              <option>12:00 PM</option>
+              <option>1:00 PM</option>
+              <option>2:00 PM</option>
+              <option>3:00 PM</option>
+              <option selected>4:00 PM</option>
+              <option>5:00 PM</option>
+              <option>6:00 PM</option>
+              <option>7:00 PM</option>
+              <option>8:00 PM</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="modal-ft">
+        <button class="btn-submit" onclick="submitModal()">Proceed to Confirmation →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
